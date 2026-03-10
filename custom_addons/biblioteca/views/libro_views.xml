@@ -14,7 +14,7 @@
         </field>
     </record>
 
-    <!-- Vista de formulario -->
+    <!-- Vista de formulario documental -->
     <record id="view_biblioteca_libro_form" model="ir.ui.view">
         <field name="name">biblioteca.libro.form</field>
         <field name="model">biblioteca.libro</field>
